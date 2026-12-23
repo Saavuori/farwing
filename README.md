@@ -13,10 +13,10 @@ The game is in development and not on the Meta store yet.
 | ![The waterfall on Veilcrown](images/waterfall.jpg) | ![A longneck on The Blank](images/longneck.jpg) |
 | ![A dolphin beside the Tide Runner](images/dolphin.jpg) | ![The Island Runner's cockpit](images/cockpit-aeroplane.jpg) |
 
-## What is in this repository
+## Six ways to get there
 
-The game's website: its pages, pictures, trailer and flying guide. The game's code is not here.
+An all-round aeroplane, a bush plane, a twin, a flying boat, a helicopter and a paraglider trike. Fly with the thumbsticks, tilt your hand like a joystick, or take the real controls in your hands. Land where you like, get out and walk.
 
-Found a mistake on the site, or have a question about the game? [Open an issue](https://github.com/Saavuori/farwing/issues).
+Questions or ideas? [Open an issue](https://github.com/Saavuori/farwing/issues).
 
 The pictures, film and text are © Saavuori, all rights reserved. Fonts: B612 and Saira (SIL Open Font License), loaded from Google Fonts. Some ground surfaces in the game use CC0 scans from [Poly Haven](https://polyhaven.com).
