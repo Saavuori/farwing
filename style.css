@@ -89,6 +89,11 @@ figcaption{font-size:.92rem;margin-top:.5rem}
 .styles p{margin:.6rem 0 0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.4rem}.two figure{margin:0}
 
+.coming{background:var(--paper-2);border-top:2px solid var(--ink)}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.2rem}.modes div{background:var(--paper);padding:1.5rem 1.6rem 1.3rem}.modes div+div{background:var(--sea);color:#e6eff1}.modes h3{font-size:2.1rem}
+.plan{margin:2.4rem 0 0}.plan div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.4rem 2rem;padding:1.2rem 0;border-top:1px solid #0f2c3a4d}
+.plan dt{font:700 1.65rem/1.1 var(--display);color:var(--ink)}.plan dd{font-family:var(--text);max-width:62ch}
+
 .foot{background:var(--sea);color:#c7d7dd;padding-block:2.8rem;font-size:.92rem}
 .foot a{color:#fff}.foot p{margin:.3rem 0;max-width:80ch}
 
@@ -117,5 +122,6 @@ thead th{border-bottom:2px solid var(--ink)}
  .guide{gap:1.5rem}.guide>nav{position:static;columns:2}
  .top nav{gap:1rem}
 }
-@media(max-width:520px){.craft,.craft .solo{grid-template-columns:minmax(0,1fr)}.craft .solo{gap:0}.wild-grid figure,.wild-grid figure.half{grid-column:1/-1}}
+@media(max-width:820px){.modes,.plan div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.hero .wrap{padding-top:7.2rem}.top .wrap{flex-wrap:wrap;gap:.6rem 1rem}.top nav{gap:.9rem}.craft,.craft .solo{grid-template-columns:minmax(0,1fr)}.craft .solo{gap:0}.wild-grid figure,.wild-grid figure.half{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

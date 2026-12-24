@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="mark" href="./">Farwing</a><nav aria-label="Main"><a href="./#islands">Islands</a><a href="./#aircraft">Aircraft</a><a href="guide.html">Guide</a><a href="pictures.html">Pictures</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="mark" href="./">Farwing</a><nav aria-label="Main"><a href="./#islands">Islands</a><a href="./#aircraft">Aircraft</a><a href="./#next">Next</a><a href="guide.html">Guide</a><a href="pictures.html">Pictures</a></nav></div></header>
 <main>
 <section class="hero"><img src="images/sunset.jpg" alt="A small aeroplane flying towards the setting sun over dark islands" width="2400" height="1350">
 <video id="sky" src="video/sunset.mp4" muted playsinline preload="none" poster="images/sunset.jpg" aria-hidden="true" tabindex="-1" hidden></video>
@@ -28,7 +28,7 @@
 <p class="note">32 seconds, with sound. In development for Meta Quest 3, not on the Meta store yet.</p></div></section>
 
 <section class="band" id="islands"><div class="wrap">
-<div class="chart-head"><h2>Three islands on the chart, one of them blank</h2><p class="lead">There are no missions and nothing to unlock. Choose an aircraft and go. This chart is drawn from the game’s own terrain, at its real scale.</p></div></div>
+<div class="chart-head"><h2>Three islands on the chart, one of them blank</h2><p class="lead">Choose an aircraft and go: every one of them is open from the start. This chart is drawn from the game’s own terrain, at its real scale.</p></div></div>
 <div class="chart"><div class="chart-scroll" tabindex="0" role="region" aria-label="Chart, scrolls sideways on small screens"><svg id="map" viewBox="-350 -2250 7000 2750" role="img" aria-labelledby="mt md"><title id="mt">Chart of the islands</title><desc id="md">Home Key at the left, Veilcrown 18 kilometres east, and The Blank about 60 kilometres east, drawn from the game's own terrain.</desc>
 <path class="grid" d="M0 -2250V500"/><text class="tiny" x="16" y="478">0 km</text><path class="grid" d="M1000 -2250V500"/><text class="tiny" x="1016" y="478">10 km</text><path class="grid" d="M2000 -2250V500"/><text class="tiny" x="2016" y="478">20 km</text><path class="grid" d="M3000 -2250V500"/><text class="tiny" x="3016" y="478">30 km</text><path class="grid" d="M4000 -2250V500"/><text class="tiny" x="4016" y="478">40 km</text><path class="grid" d="M5000 -2250V500"/><text class="tiny" x="5016" y="478">50 km</text><path class="grid" d="M6000 -2250V500"/><text class="tiny" x="6016" y="478">60 km</text><path class="grid" d="M-350 -2000H6650"/><path class="grid" d="M-350 -1000H6650"/><path class="grid" d="M-350 0H6650"/><path class="route" d="M60 -10L1270 -460M2290 -720L5130 -1330"/>
 <circle class="port" cx="0" cy="0" r="38"/><text class="name" x="-60" y="240">Home Key</text><text class="small" x="-54" y="330">you start here</text>
@@ -92,6 +92,17 @@
 <figure><img src="images/haul-ramp.jpg" loading="lazy" width="1200" height="675" alt="A freighter on a runway with its rear ramp down"><figcaption>In the big ones, land, get up from your seat and walk out over the ramp.</figcaption></figure></div>
 <p>Before your first flight the game takes about six seconds to learn your size. After that every seat fits you.</p>
 <p style="margin-top:2rem"><a class="button" href="guide.html">Read the flying guide</a></p></div></section>
+
+<section class="coming band" id="next"><div class="wrap"><h2>Coming next: a reason to take off again</h2>
+<p class="lead">This part is being built now. It is not in the game yet, and it may change on the way.</p>
+<div class="modes"><div><h3>Free</h3><p>The game as it is today. Every aircraft, every place, any hour. Just fly.</p></div>
+<div><h3>Career</h3><p>Start with one aeroplane and earn the rest, rank by rank. There is no money, no clock to beat, and a crash costs you nothing.</p></div></div>
+<dl class="plan">
+<div><dt>Errands</dt><dd>Small favours for people on the islands, off a board at Home Key. Take the post to Gull Rock. Fly four dozen eggs to Palmera and put them down gently. Find a rowing boat that slipped its rope in the night. You load the crates with your own hands.</dd></div>
+<div><dt>A camera and a field journal</dt><dd>Lift the camera to your eye, frame, and press. The journal has a page for each animal and place worth a picture, and your own best photograph goes on it.</dd></div>
+<div><dt>A hut at Home Key</dt><dd>What you bring home goes on the shelf, and your pictures go on the wall. It starts out empty.</dd></div>
+<div><dt>A logbook and a scoreboard</dt><dd>Your flights, landings and finds, and your best results beside those of others who play on the same headset.</dd></div>
+</dl></div></section>
 </main>
 <script>
 const map=document.getElementById('map'),b=document.getElementById('survey'),said=document.getElementById('said');

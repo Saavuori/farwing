@@ -29,6 +29,15 @@ Fly with the thumbsticks, tilt your hand like a joystick, or take the real contr
 - **The Blank**, which every chart leaves white. Something in there never died out.
 - Empty houses to walk into, dragons and iguanas on the beaches, dolphins and whales in the sea.
 
+## Coming next
+
+Being built now, and not in the game yet:
+
+- **Free or Career.** Free is the game as it is today, with everything open. In Career you start with one aeroplane and earn the rest. No money, no clock, and a crash costs nothing.
+- **Errands** off a board at Home Key: the post, a box of eggs, a boat that drifted away.
+- **A camera and a field journal** for the animals and places you find.
+- **A hut** that fills with what you bring home, and later a logbook and a scoreboard.
+
 Questions or ideas? [Open an issue](https://github.com/Saavuori/farwing/issues).
 
 The pictures, film and text are © Saavuori, all rights reserved. Fonts: B612 and Saira (SIL Open Font License), loaded from Google Fonts. Some ground surfaces in the game use CC0 scans from [Poly Haven](https://polyhaven.com).
