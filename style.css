@@ -6,7 +6,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.65 var(--text)}
 img,video{display:block;max-width:100%;height:auto}
 a{color:inherit;text-underline-offset:.2em}
-a:focus-visible,button:focus-visible,summary:focus-visible,.chart-scroll:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1;margin:0;text-wrap:balance}
 h2{font-size:clamp(2.3rem,5.5vw,4rem)}
 h3{font-size:1.65rem}
@@ -22,7 +22,7 @@ p{margin:.8em 0;max-width:62ch}
 .top{position:absolute;z-index:2;inset:0 0 auto;color:#fff}
 .top .wrap{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding-block:1.1rem}
 .top a{text-decoration:none}.top a:hover{text-decoration:underline}
-.top nav{display:flex;gap:1.4rem;font-size:.92rem}
+.top nav{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;font-size:.92rem}
 .mark{font:700 1.35rem/1 var(--display)}
 .top.plain{position:static;background:var(--sea)}
 
@@ -43,8 +43,7 @@ p{margin:.8em 0;max-width:62ch}
 .chart-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1rem 4rem;align-items:end}
 .chart-head p{margin:0}
 .chart{margin-top:2.2rem;background:var(--paper-2);border-block:2px solid var(--ink)}
-.chart-scroll{overflow-x:auto}
-.chart svg{display:block;width:100%;min-width:1000px;height:auto}
+.chart svg{display:block;width:100%;height:auto}
 .chart text{font-family:var(--text);fill:var(--ink)}
 .chart .name{font-family:var(--display);font-weight:700;font-size:150px}
 .chart .small{font-size:62px}.chart .tiny{font-family:var(--mono);font-size:50px;fill:var(--ink-2)}
@@ -123,5 +122,13 @@ thead th{border-bottom:2px solid var(--ink)}
  .top nav{gap:1rem}
 }
 @media(max-width:820px){.modes,.plan div{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.hero .wrap{padding-top:7.2rem}.top .wrap{flex-wrap:wrap;gap:.6rem 1rem}.top nav{gap:.9rem}.craft,.craft .solo{grid-template-columns:minmax(0,1fr)}.craft .solo{gap:0}.wild-grid figure,.wild-grid figure.half{grid-column:1/-1}}
+@media(max-width:520px){.craft,.craft .solo{grid-template-columns:minmax(0,1fr)}.craft .solo{gap:0}.wild-grid figure,.wild-grid figure.half{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* phones: nothing scrolls sideways. The chart keeps its names, large enough to read; the controls become a list */
+@media(max-width:820px){.place{grid-template-columns:minmax(0,1fr);gap:1rem}.chart .name{font-size:240px;transform:translateY(70px)}.chart .blank{text-anchor:middle;transform:translate(310px,40px)}.chart .small,.chart .tiny{display:none}
+ .route{stroke-width:20}.l0,.unknown{stroke-width:12}.port{r:60px;stroke-width:24px}table{min-width:0}}
+@media(max-width:520px){.chart .name{font-size:330px;transform:translateY(120px)}.chart .blank{transform:translate(310px,90px)}
+ .rows thead{display:none}.rows tr{display:block;padding:.75rem 0;border-bottom:1px solid #0f2c3a4d}.rows th,.rows td{display:block;border:0;padding:.1rem 0}.rows td:empty{display:none}
+ .rows td:not([colspan])::before{content:"Helicopter: ";color:var(--ink-2)}.rows td:not([colspan]):nth-child(2)::before{content:"Aeroplanes, trike: "}}
+@media(max-width:620px){.top .wide{display:none}.top .wrap{flex-wrap:wrap;gap:.4rem 1rem}}
+@media(max-width:520px){.hero h1{font-size:21vw}}

@@ -8,16 +8,20 @@ A flying game for Meta Quest 3. Take an aeroplane, a flying boat or a helicopter
 
 The game is in development and not on the Meta store yet.
 
-| | |
-| --- | --- |
-| ![The waterfall on Veilcrown](images/waterfall.jpg) | ![A longneck on The Blank](images/longneck.jpg) |
-| ![A dolphin beside the Tide Runner](images/dolphin.jpg) | ![The Island Runner's cockpit](images/cockpit-aeroplane.jpg) |
+<p>
+<img src="images/waterfall.jpg" alt="The waterfall on Veilcrown" width="49%">
+<img src="images/longneck.jpg" alt="A longneck on The Blank" width="49%">
+<img src="images/dolphin.jpg" alt="A dolphin beside the Tide Runner" width="49%">
+<img src="images/cockpit-aeroplane.jpg" alt="The Island Runner's cockpit" width="49%">
+</p>
 
 ## Thirteen ways to get there
 
-| | | |
-| --- | --- | --- |
-| ![A small jet over a beach](images/craft-jet-runner.jpg) | ![A red and white biplane](images/craft-loop-runner.jpg) | ![A tiny helicopter with a round glass cabin](images/craft-dew-runner.jpg) |
+<p>
+<img src="images/craft-jet-runner.jpg" alt="A small jet over a beach" width="32%">
+<img src="images/craft-loop-runner.jpg" alt="A red and white biplane" width="32%">
+<img src="images/craft-dew-runner.jpg" alt="A tiny helicopter with a round glass cabin" width="32%">
+</p>
 
 Nine aeroplanes, from a bush plane and a flying boat to a glider, a biplane, a small jet and a four-engined freighter. Three helicopters, one of them big enough to walk through. And a paraglider trike.
 
