@@ -9,6 +9,9 @@ A flying game for Meta Quest 3. Take an aeroplane, a flying boat or a helicopter
 The game is in development and not on the Meta store yet.
 
 <p>
+<img src="images/stone-choir.jpg" alt="Under the great bridge at the Stone Choir" width="49%">
+<img src="images/emberhorn-night.jpg" alt="Lava on Emberhorn at night" width="49%">
+<img src="images/winterhark.jpg" alt="Through an iceberg on Winterhark" width="49%">
 <img src="images/waterfall.jpg" alt="The waterfall on Veilcrown" width="49%">
 <img src="images/longneck.jpg" alt="A longneck on The Blank" width="49%">
 <img src="images/dolphin.jpg" alt="A dolphin beside the Tide Runner" width="49%">
@@ -29,9 +32,17 @@ Fly with the thumbsticks, tilt your hand like a joystick, or take the real contr
 
 ## What is out there
 
+Eleven islands, 18 to 72 km from home:
+
 - **Veilcrown**, a drowned volcano with a waterfall at the end of its canyon.
 - **The Blank**, which every chart leaves white. Something in there never died out.
-- Empty houses to walk into, dragons and iguanas on the beaches, dolphins and whales in the sea.
+- **The Stone Choir**, a bay of standing stones that hum in the wind, with arches to fly under.
+- **Emberhorn**, a live volcano with lava down its side.
+- **Winterhark**, a fjord with a glacier at its head and an iceberg you can fly through.
+- **Lanternwell**, with a river cave under it, big enough to fly through.
+- **Skyglass**, a salt plain that mirrors the sky.
+- **Hacklestone**, **Highshade**, **Stillwater** and **Palesand**: lanes between blades of stone, a canyon under umbrella trees, a deep hole in a reef, and white dunes with pools of rain.
+- Empty houses to walk into, dragons and iguanas on the beaches, dolphins and whales in the sea, and elephants, seals, camels, monkeys, tortoises and flamingos on the islands.
 
 ## Coming next
 
