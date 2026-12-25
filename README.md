@@ -44,14 +44,18 @@ Eleven islands, 18 to 72 km from home:
 - **Hacklestone**, **Highshade**, **Stillwater** and **Palesand**: lanes between blades of stone, a canyon under umbrella trees, a deep hole in a reef, and white dunes with pools of rain.
 - Empty houses to walk into, dragons and iguanas on the beaches, dolphins and whales in the sea, and elephants, seals, camels, monkeys, tortoises and flamingos on the islands.
 
-## Coming next
+## Free or Career
 
-Being built now, and not in the game yet:
+<p>
+<img src="images/career-card.jpg" alt="Touching the first card on the board" width="49%">
+<img src="images/career-journal.jpg" alt="A page of the field journal" width="49%">
+</p>
 
-- **Free or Career.** Free is the game as it is today, with everything open. In Career you start with one aeroplane and earn the rest. No money, no clock, and a crash costs nothing.
-- **Errands** off a board at Home Key: the post, a box of eggs, a boat that drifted away.
+- **Free** is just flying, with everything open.
+- **Career** starts with one aeroplane, and you earn the rest over six ranks. No money, no clock, and a crash costs nothing.
+- **Fourteen errands** off a board at Home Key: the post, a box of eggs, a boat that drifted away.
 - **A camera and a field journal** for the animals and places you find.
-- **A hut** that fills with what you bring home, and later a logbook and a scoreboard.
+- **A hut** that fills with what you bring home, a logbook, and best results for up to three people on one headset.
 
 Questions or ideas? [Open an issue](https://github.com/Saavuori/farwing/issues).
 

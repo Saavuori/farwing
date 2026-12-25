@@ -12,10 +12,10 @@
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=B612+Mono&family=B612:wght@400;700&family=Saira+Condensed:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=e7e943ff">
+<link rel="stylesheet" href="style.css?v=576f8ae6">
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="mark" href="./">Farwing</a><nav aria-label="Main"><a class="wide" href="./#islands">Islands</a><a href="./#aircraft">Aircraft</a><a class="wide" href="./#next">Next</a><a href="guide.html">Guide</a><a href="pictures.html">Pictures</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="mark" href="./">Farwing</a><nav aria-label="Main"><a class="wide" href="./#islands">Islands</a><a href="./#aircraft">Aircraft</a><a class="wide" href="./#career">Career</a><a href="guide.html">Guide</a><a href="pictures.html">Pictures</a></nav></div></header>
 <main>
 <section class="hero"><img src="images/sunset.jpg" alt="A small aeroplane flying towards the setting sun over dark islands" width="2400" height="1350">
 <video id="sky" src="video/sunset.mp4" muted playsinline preload="none" poster="images/sunset.jpg" aria-hidden="true" tabindex="-1" hidden></video>
@@ -24,11 +24,11 @@
 <div class="buttons"><a class="button" href="#trailer">Watch the trailer</a><a class="button quiet" href="guide.html">Learn to fly</a></div></div></div></section>
 
 <section class="film band" id="trailer"><div class="wrap">
-<video controls preload="none" poster="images/stone-choir-dawn.jpg" src="video/farwing-trailer.mp4?v=2" aria-label="The Farwing trailer, 62 seconds"></video>
+<video controls preload="none" poster="images/stone-choir-dawn.jpg" src="video/farwing-trailer.mp4?v=3" aria-label="The Farwing trailer, 66 seconds"></video>
 <p class="note">About a minute, with sound. In development for Meta Quest 3, not on the Meta store yet.</p></div></section>
 
 <section class="band" id="islands"><div class="wrap">
-<div class="chart-head"><h2>Eleven islands on the chart, one of them blank</h2><p class="lead">Choose an aircraft and go: every one of them is open from the start. Nine of these islands are new. The chart is drawn from the game’s own terrain, at its real scale.</p></div></div>
+<div class="chart-head"><h2>Eleven islands on the chart, one of them blank</h2><p class="lead">Choose an aircraft and go: in Free, every one of them is open from the start. Nine of these islands are new. The chart is drawn from the game’s own terrain, at its real scale.</p></div></div>
 <div class="chart"><div class="wrap sheet"><svg id="map" viewBox="-6250 -8000 13000 13150" role="img" aria-labelledby="mt md"><title id="mt">Chart of the islands</title><desc id="md">Home Key in the middle and eleven islands round it, 18 to 72 kilometres away, drawn from the game's own terrain. The list beside it gives the way to each.</desc>
 <path class="grid" d="M-6000 -8000V5150"/><path class="grid" d="M-5000 -8000V5150"/><path class="grid" d="M-4000 -8000V5150"/><path class="grid" d="M-3000 -8000V5150"/><path class="grid" d="M-2000 -8000V5150"/><path class="grid" d="M-1000 -8000V5150"/><path class="grid" d="M0 -8000V5150"/><path class="grid" d="M1000 -8000V5150"/><path class="grid" d="M2000 -8000V5150"/><path class="grid" d="M3000 -8000V5150"/><path class="grid" d="M4000 -8000V5150"/><path class="grid" d="M5000 -8000V5150"/><path class="grid" d="M6000 -8000V5150"/><path class="grid" d="M-6250 -7000H6750"/><path class="grid" d="M-6250 -6000H6750"/><path class="grid" d="M-6250 -5000H6750"/><path class="grid" d="M-6250 -4000H6750"/><path class="grid" d="M-6250 -3000H6750"/><path class="grid" d="M-6250 -2000H6750"/><path class="grid" d="M-6250 -1000H6750"/><path class="grid" d="M-6250 0H6750"/><path class="grid" d="M-6250 1000H6750"/><path class="grid" d="M-6250 2000H6750"/><path class="grid" d="M-6250 3000H6750"/><path class="grid" d="M-6250 4000H6750"/><path class="grid" d="M-6250 5000H6750"/><path class="route" d="M80 -25L1270 -400M2290 -720L5130 -1330"/>
 <circle class="port" cx="0" cy="0" r="75"/><text class="name" x="-190" y="130" text-anchor="end">Home Key</text>
@@ -96,7 +96,7 @@
 <figure class="wide-s"><img src="images/crab.jpg" loading="lazy" width="1140" height="641" alt="A speckled crab on the sand"><figcaption>Crabs, if you get out and walk.</figcaption></figure>
 </div></div></section>
 
-<section class="band" id="aircraft"><div class="wrap"><h2>Thirteen ways to get there</h2><p class="lead">All of them are yours from the first flight.</p>
+<section class="band" id="aircraft"><div class="wrap"><h2>Thirteen ways to get there</h2><p class="lead">In Free, all of them are yours from the first flight. In Career you earn them.</p>
 <h3 class="kind">Aeroplanes</h3><ul class="craft">
 <li><img src="images/craft-island-runner.jpg" loading="lazy" width="960" height="720" alt="A red and white high-wing aeroplane on a runway"><div><h3>Island Runner</h3><p>The all-rounder. Start with this one.</p></div></li>
 <li><img src="images/craft-bush-runner.jpg" loading="lazy" width="960" height="720" alt="An orange aeroplane with big tyres"><div><h3>Bush Runner</h3><p>Big wing, strong flaps, a stick between your knees. For short, rough strips.</p></div></li>
@@ -125,15 +125,19 @@
 <p>Before your first flight the game takes about six seconds to learn your size. After that every seat fits you.</p>
 <p style="margin-top:2rem"><a class="button" href="guide.html">Read the flying guide</a></p></div></section>
 
-<section class="coming band" id="next"><div class="wrap"><h2>Coming next: a reason to take off again</h2>
-<p class="lead">This part is being built now. It is not in the game yet, and it may change on the way.</p>
-<div class="modes"><div><h3>Free</h3><p>The game as it is today. Every aircraft, every place, any hour. Just fly.</p></div>
-<div><h3>Career</h3><p>Start with one aeroplane and earn the rest, rank by rank. There is no money, no clock to beat, and a crash costs you nothing.</p></div></div>
+<section class="coming band" id="career"><div class="wrap"><h2>Career: a reason to take off again</h2>
+<p class="lead">Fly as you please, or start with one aeroplane and a card on a board.</p>
+<div class="modes"><div><h3>Free</h3><p>Every aircraft, every place, any hour. Just fly.</p></div>
+<div><h3>Career</h3><p>Start with one aeroplane and earn the rest over six ranks. There is no money, no clock to beat, and a crash costs you nothing.</p></div></div>
+<div class="two"><figure><img src="images/career-card.jpg" loading="lazy" width="1920" height="1080" alt="A hand in a green sleeve touching a yellow card that says: The post for Gull Rock"><figcaption>Touch a card and the job is yours.</figcaption></figure>
+<figure><img src="images/career-hangar.jpg" loading="lazy" width="1920" height="1080" alt="A red and white aeroplane standing in a hangar, seen from the door"><figcaption>The aircraft you have earned waits in the hangar.</figcaption></figure>
+<figure><img src="images/career-camera.jpg" loading="lazy" width="1920" height="1080" alt="Horned dinosaurs in a forest clearing, seen over a camera with a frame round them"><figcaption>Lift the camera to your eye, frame, and press.</figcaption></figure>
+<figure><img src="images/career-journal.jpg" loading="lazy" width="1920" height="1080" alt="An open journal with a photograph of the dinosaurs, named The Ringfrills, and three stars"><figcaption>Your best picture goes on the page.</figcaption></figure></div>
 <dl class="plan">
-<div><dt>Errands</dt><dd>Small favours for people on the islands, off a board at Home Key. Take the post to Gull Rock. Fly four dozen eggs to Palmera and put them down gently. Find a rowing boat that slipped its rope in the night. You load the crates with your own hands.</dd></div>
-<div><dt>A camera and a field journal</dt><dd>Lift the camera to your eye, frame, and press. The journal has a page for each animal and place worth a picture, and your own best photograph goes on it.</dd></div>
+<div><dt>Fourteen errands</dt><dd>Small favours for people on the islands. Take the post to Gull Rock. Fly four dozen eggs to Palmera and put them down gently. Find a rowing boat that slipped its rope in the night. You load the crates with your own hands.</dd></div>
+<div><dt>A camera and a field journal</dt><dd>The journal has a page for each animal and place worth a picture. Come closer, or at a better hour, and the page earns another star.</dd></div>
 <div><dt>A hut at Home Key</dt><dd>What you bring home goes on the shelf, and your pictures go on the wall. It starts out empty.</dd></div>
-<div><dt>A logbook and a scoreboard</dt><dd>Your flights, landings and finds, and your best results beside those of others who play on the same headset.</dd></div>
+<div><dt>A logbook and best results</dt><dd>Your flights, landings and finds. Up to three people can each have a career on the same headset, side by side.</dd></div>
 </dl></div></section>
 </main>
 <script>

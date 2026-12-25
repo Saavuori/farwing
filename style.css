@@ -91,7 +91,7 @@ figcaption{font-size:.92rem;margin-top:.5rem}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.4rem}.two figure{margin:0}.more{margin-block:clamp(3rem,7vw,5.5rem);gap:2.4rem 1.2rem}.more h3{margin-top:.9rem}
 
 .coming{background:var(--paper-2);border-top:2px solid var(--ink)}
-.modes{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.2rem}.modes div{background:var(--paper);padding:1.5rem 1.6rem 1.3rem}.modes div+div{background:var(--sea);color:#e6eff1}.modes h3{font-size:2.1rem}
+.coming .two{margin-top:1.2rem}.modes{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.2rem}.modes div{background:var(--paper);padding:1.5rem 1.6rem 1.3rem}.modes div+div{background:var(--sea);color:#e6eff1}.modes h3{font-size:2.1rem}
 .plan{margin:2.4rem 0 0}.plan div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.4rem 2rem;padding:1.2rem 0;border-top:1px solid #0f2c3a4d}
 .plan dt{font:700 1.65rem/1.1 var(--display);color:var(--ink)}.plan dd{font-family:var(--text);max-width:62ch}
 
